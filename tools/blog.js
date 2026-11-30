@@ -214,7 +214,7 @@ for (const l of ["es", "ca"]) {
 ${a.cuerpo.split(/\r?\n/).map((x) => (x ? "      " + x : x)).join("\n")}
 
       <div class="articulo-acciones">
-        <a class="btn btn-degradado" href="../reservar.html">${t.reservar}</a>
+        <a class="btn btn-degradado" href="https://reservas.vibrastreetfood.com/?lang=${l}&amp;utm_source=web&amp;utm_medium=boton">${t.reservar}</a>
         <a class="btn btn-borde" href="../carta.html">${t.carta}</a>
       </div>
       <p class="articulo-volver"><a href="./">${t.volver}</a></p>

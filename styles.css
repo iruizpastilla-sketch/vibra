@@ -798,25 +798,23 @@ html.js .reveal[data-retraso="3"] { transition-delay: 0.24s; }
 }
 
 /* =============================================================
-   16. Página de reservas (módulo CoverManager)
+   16. Página de reservas (botón a reservas.vibrastreetfood.com)
    ============================================================= */
 .reserva-seccion { padding-top: 0; }
 .reserva-marco {
   background: var(--negro-3);
   border: 1px solid var(--linea);
   border-radius: 22px;
-  padding: clamp(0.8rem, 2vw, 1.4rem);
-  overflow: hidden;
+  padding: clamp(1.8rem, 5vw, 3rem) clamp(1.2rem, 4vw, 2.5rem);
 }
-.reserva-marco iframe {
-  display: block;
-  width: 100%;
-  min-height: 550px;
-  border: 0;
-  border-radius: 12px;
-  /* El modulo de CoverManager esta tematizado en oscuro: fondo a juego para cargar sin destello */
-  background: var(--negro-3);
+.reserva-elegir {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
 }
+.reserva-elegir p { color: var(--texto-2); }
 .reserva-red {
   margin-top: 1.5rem;
   display: flex;

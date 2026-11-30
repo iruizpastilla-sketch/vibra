@@ -27,7 +27,7 @@
   <link rel="preload" as="font" type="font/woff2" href="../fuentes/anton-400.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="../fuentes/poppins-400.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="../fuentes/poppins-600.woff2" crossorigin>
-  <link rel="stylesheet" href="../styles.css?v=20261119b">
+  <link rel="stylesheet" href="../styles.css?v=20261130a">
   <!-- Analitica sin cookies (Umami Cloud). data-domains hace que solo cuente visitas en el dominio real, no en local -->
   <script defer src="https://cloud.umami.is/script.js" data-website-id="fc84f6c0-e986-4f75-be10-222ac8fc00f7" data-domains="vibrastreetfood.com,www.vibrastreetfood.com"></script>
 </head>
@@ -65,7 +65,7 @@
             <a class="pedir-opcion" href="https://www.ubereats.com/es/store/vibra-street-food/WP0HFCpOVDeJAS2pDlGrjQ" target="_blank" rel="noopener"><span class="pedir-logo pedir-logo--uber">Uber Eats</span><span>Demanar ↗</span></a>
           </div></div>
         </div>
-        <a class="btn btn-degradado btn-reservar" href="reservar.html">Reservar</a>
+        <a class="btn btn-degradado btn-reservar" href="https://reservas.vibrastreetfood.com/?lang=ca&amp;utm_source=web&amp;utm_medium=boton">Reservar</a>
         <button class="hamburguesa" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Menú" data-menu-btn>
           <span></span><span></span><span></span>
         </button>
@@ -81,7 +81,7 @@
       <a class="enlace-movil" href="novedades.html">Novetats</a>
       <a class="enlace-movil" href="contacto.html">Contacte</a>
       <div class="menu-movil-pie">
-        <a class="btn btn-degradado btn-grande" href="reservar.html">Reservar taula</a>
+        <a class="btn btn-degradado btn-grande" href="https://reservas.vibrastreetfood.com/?lang=ca&amp;utm_source=web&amp;utm_medium=boton">Reservar taula</a>
         <button class="btn btn-fantasma btn-grande" type="button" data-pedir-abrir aria-haspopup="dialog">Demanar a domicili</button>
         <a class="menu-movil-idioma" href="../reservar.html" lang="es">Castellano</a>
         <a href="https://www.instagram.com/vibrastreetfood" target="_blank" rel="noopener">Instagram — @vibrastreetfood</a>
@@ -99,13 +99,12 @@
       </div>
     </section>
 
-    <!-- ===== MÒDUL DE RESERVES (CoverManager) =====
-         Es carrega directament només en aquesta pàgina. El mòdul està en
-         castellà (CoverManager no ofereix versió en català d'aquest local). -->
+    <!-- ===== RESERVA: a reservas.vibrastreetfood.com, el nostre programa (des del 30/11/2026) ===== -->
     <section class="reserva-seccion seccion">
       <div class="contenedor">
-        <div class="reserva-marco reveal">
-          <script type="text/javascript" src="https://www.covermanager.com/js/iframeResizer/iframeResizer.min.js"></script><iframe id="restaurante-vibra" title="Reserves" src="https://www.covermanager.com/reservation/module_restaurant/restaurante-vibra/catalan" allow="payment" frameborder="0" height="550" width="100%" onload="iFrameResize();"></iframe>
+        <div class="reserva-marco reserva-elegir reveal">
+          <a class="btn btn-degradado btn-grande" href="https://reservas.vibrastreetfood.com/?lang=ca&amp;utm_source=web&amp;utm_medium=boton">Triar dia i hora</a>
+          <p>Et arriba la confirmació a l’instant per correu electrònic.</p>
         </div>
         <div class="reserva-red reveal" data-retraso="1">
           <p><strong>Grup gran, esdeveniment o alguna cosa especial?</strong> Tenim un espai per a grups a la planta de baix. T'expliquem com va a <a href="grupos.html">grups i esdeveniments</a>, o ens ho expliques per telèfon o WhatsApp.</p>
@@ -154,7 +153,7 @@
           <ul>
             <li><a href="https://www.instagram.com/vibrastreetfood" target="_blank" rel="noopener">Instagram</a></li>
             <li><a href="https://www.tiktok.com/@vibrastreetfood" target="_blank" rel="noopener">TikTok</a></li>
-            <li><a href="reservar.html">Reservar taula</a></li>
+            <li><a href="https://reservas.vibrastreetfood.com/?lang=ca&amp;utm_source=web&amp;utm_medium=boton">Reservar taula</a></li>
             <li><a href="local.html">El local</a></li>
             <li><a href="grupos.html">Grups i esdeveniments</a></li>
             <li><a href="carta.html">La carta</a></li>
@@ -197,6 +196,6 @@
   <script defer src="../lib/gsap.min.js"></script>
   <script defer src="../lib/ScrollTrigger.min.js"></script>
   <script defer src="../lib/manifest.js"></script>
-  <script defer src="../main.js?v=20260920a"></script>
+  <script defer src="../main.js?v=20261130a"></script>
 </body>
 </html>

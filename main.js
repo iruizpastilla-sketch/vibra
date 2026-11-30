@@ -438,7 +438,7 @@
     };
     // El orden importa: marcar() no sobreescribe, así el conmutador de idioma de reservar.html cuenta como "idioma"
     marcar(".cabecera-idioma, .menu-movil-idioma", "idioma", { nombre: "destino", valor: function (el) { return el.getAttribute("hreflang") || el.getAttribute("lang") || ""; } });
-    marcar('a[href$="reservar.html"]:not(.cabecera-idioma):not(.menu-movil-idioma)', "reservar");
+    marcar('a[href^="https://reservas.vibrastreetfood.com"], a[href$="reservar.html"]:not(.cabecera-idioma):not(.menu-movil-idioma)', "reservar");
     marcar("[data-pedir-abrir]", "pedir-abrir");
     marcar(".pedir-opcion", "pedir-app", { nombre: "app", valor: function (el) { return /glovo/i.test(el.href) ? "glovo" : "uber"; } });
     marcar('a[href^="tel:"]', "llamar");
