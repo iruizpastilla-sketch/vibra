@@ -108,17 +108,45 @@
   <!-- BLOG -->
   <url>
     <loc>https://vibrastreetfood.com/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/ca/blog/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/milanesa-que-es-y-diferencia-con-el-escalope.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/milanesa-que-es-y-diferencia-con-el-escalope.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/milanesa-que-es-i-diferencia-amb-l-escalop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/milanesa-que-es-y-diferencia-con-el-escalope.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/milanesa-que-es-i-diferencia-amb-l-escalop.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/milanesa-que-es-y-diferencia-con-el-escalope.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/milanesa-que-es-i-diferencia-amb-l-escalop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/milanesa-que-es-y-diferencia-con-el-escalope.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/que-hacer-en-lleida-en-navidad.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/que-hacer-en-lleida-en-navidad.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/que-fer-a-lleida-per-nadal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/que-hacer-en-lleida-en-navidad.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/que-fer-a-lleida-per-nadal.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/que-hacer-en-lleida-en-navidad.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/que-fer-a-lleida-per-nadal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/que-hacer-en-lleida-en-navidad.html"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/blog/que-son-los-tequenos.html</loc>
