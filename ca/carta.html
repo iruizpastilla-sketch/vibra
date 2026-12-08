@@ -108,6 +108,7 @@
     <!-- ===== SUBNAV DE CATEGORIES ===== -->
     <nav class="carta-nav" aria-label="Categories de la carta">
       <div class="carta-nav-int" data-carta-nav>
+        <a class="chip" href="#novedades">Novetats</a>
         <a class="chip" href="#compartir">Per compartir</a>
         <a class="chip" href="#dips">Dips</a>
         <a class="chip" href="#burgers">Burgers</a>
@@ -119,6 +120,25 @@
         <a class="chip" href="#extras">Extres</a>
       </div>
     </nav>
+
+    <!-- ===== NOVEDADES: lo primero que se ve al llegar con el QR =====
+         Lo nuevo va aquí arriba, como un plato más, y además en su apartado. El vídeo sale de imagenes/novedades/ con node tools/archivo-novedades.js -->
+    <section class="carta-seccion alterna claro" id="novedades">
+      <div class="contenedor">
+        <div class="carta-cab reveal">
+          <h2>Novetats</h2>
+          <p class="carta-frase">El darrer que ha sortit de la cuina</p>
+        </div>
+        <div class="carta-grid reveal">
+          <article class="plato">
+            <video class="plato-foto" src="../imagenes/web/novedades/2026-12-cheesecake-ferrero.mp4" poster="../imagenes/web/novedades/2026-12-cheesecake-ferrero-540.webp" autoplay muted loop playsinline preload="metadata" aria-label="Cheesecake Ferrero"></video>
+            <h3>Cheesecake Ferrero <span class="badge badge-mes">Novetat</span></h3>
+            <p class="plato-desc">Pastís de formatge amb crema d'avellanes, base de galeta i mantega, coberta de crema d'avellanes i un bombó a cada ració.</p>
+            <p class="plato-precio"><span class="precio-cifra">6,50 €</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <!-- ===== 01 PER COMPARTIR ===== -->
     <section class="carta-seccion" id="compartir">
@@ -440,6 +460,12 @@
             <img src="../imagenes/web/cheesecake.webp" alt="Cheesecake" loading="lazy" decoding="async">
             <h3>Cheesecake</h3>
             <p class="plato-desc">Amb quin topping t'agrada més? Lotus, festuc o Kinder Bueno.</p>
+            <p class="plato-precio"><span class="precio-cifra">6,50 €</span></p>
+          </article>
+          <article class="plato">
+            <img class="plato-foto" src="../imagenes/web/cheesecake-ferrero.webp" alt="Cheesecake Ferrero" loading="lazy" decoding="async">
+            <h3>Cheesecake Ferrero <span class="badge badge-mes">Novetat</span></h3>
+            <p class="plato-desc">Pastís de formatge amb crema d'avellanes, base de galeta i mantega, coberta de crema d'avellanes i un bombó a cada ració.</p>
             <p class="plato-precio"><span class="precio-cifra">6,50 €</span></p>
           </article>
           <article class="plato">
