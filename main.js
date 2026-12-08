@@ -594,16 +594,36 @@
         if (el.dataset.srcset) { el.srcset = el.dataset.srcset; el.removeAttribute("data-srcset"); }
         if (el.dataset.src) { el.src = el.dataset.src; el.removeAttribute("data-src"); }
       });
+      // Vídeo de una diapositiva (<video data-src>): se pide al acercarse y se reproduce, sin sonido, cuando se ve
+      if (reducirMovimiento) return;
+      $$("video[data-src]", slide).forEach(function (v) {
+        var caja = v.parentNode;
+        v.addEventListener("playing", function () { caja.classList.add("con-video"); });
+        v.addEventListener("error", function () { caja.classList.remove("con-video"); });
+        v.muted = true;
+        v.src = v.dataset.src; v.removeAttribute("data-src");
+      });
     };
+    // El vídeo de la diapositiva activa empieza desde el principio; el de las demás se para
+    var videos = function (slide, activo) {
+      $$("video", slide).forEach(function (v) {
+        if (!v.getAttribute("src")) return;
+        if (activo) { try { v.currentTime = 0; } catch (e) {} var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else v.pause();
+      });
+    };
+    // Cada diapositiva puede durar lo suyo con data-dur (en ms), p. ej. lo que dura su vídeo
+    var durDe = function () { return parseInt(slides[actual].getAttribute("data-dur"), 10) || DUR; };
 
     var reiniciar = function () {
       clearTimeout(temporizador);
       if (pausado || reducirMovimiento) return;
-      temporizador = setTimeout(function () { ir(actual + 1); }, DUR);
+      temporizador = setTimeout(function () { ir(actual + 1); }, durDe());
     };
     // Reinicia la barra de progreso del punto activo (aunque sea el mismo elemento)
     var barra = function () {
       var activo = puntos[actual];
+      hero.style.setProperty("--hero-dur", durDe() + "ms");
       if (activo) { activo.classList.remove("is-activa"); void activo.offsetWidth; activo.classList.add("is-activa"); }
     };
     var ir = function (i) {
@@ -618,6 +638,8 @@
       }
       prev.classList.remove("is-activa");
       next.classList.add("is-activa");
+      videos(prev, false);
+      videos(next, true);
       entrar(next, 0.25);
       puntos.forEach(function (p, j) {
         p.classList.toggle("is-activa", j === actual);

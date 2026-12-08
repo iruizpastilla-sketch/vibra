@@ -2396,3 +2396,8 @@ body:has(.blog-papel) .cabecera { background: rgba(0, 0, 0, 0.92); -webkit-backd
 
 /* Plato con foto o vídeo propio (no recortado): Novedades de la carta */
 .plato .plato-foto { display: block; width: auto; height: 220px; max-width: 78%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; margin: 0 auto 1.2rem; filter: none; box-shadow: 0 16px 28px rgba(0, 0, 0, 0.45); }
+
+/* Diapositiva con vídeo vertical: en pantalla ancha el vídeo va entero a la derecha, sobre su foto de fondo */
+@media (orientation: landscape) {
+  .hero-media--vertical video { object-fit: contain; object-position: 85% center; }
+}
