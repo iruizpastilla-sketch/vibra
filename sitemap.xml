@@ -108,17 +108,45 @@
   <!-- BLOG -->
   <url>
     <loc>https://vibrastreetfood.com/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/ca/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/hamburguesa-vegetariana-de-que-se-hace.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/hamburguesa-vegetariana-de-que-se-hace.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/hamburguesa-vegetariana-de-que-es-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/hamburguesa-vegetariana-de-que-se-hace.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/hamburguesa-vegetariana-de-que-es-fa.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/hamburguesa-vegetariana-de-que-se-hace.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/hamburguesa-vegetariana-de-que-es-fa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/hamburguesa-vegetariana-de-que-se-hace.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/salsas-para-hamburguesa.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/salsas-para-hamburguesa.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/salses-per-a-hamburguesa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/salsas-para-hamburguesa.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/salses-per-a-hamburguesa.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/salsas-para-hamburguesa.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/salses-per-a-hamburguesa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/salsas-para-hamburguesa.html"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/blog/milanesa-que-es-y-diferencia-con-el-escalope.html</loc>
