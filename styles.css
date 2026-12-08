@@ -2397,7 +2397,29 @@ body:has(.blog-papel) .cabecera { background: rgba(0, 0, 0, 0.92); -webkit-backd
 /* Plato con foto o vídeo propio (no recortado): Novedades de la carta */
 .plato .plato-foto { display: block; width: auto; height: 220px; max-width: 78%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; margin: 0 auto 1.2rem; filter: none; box-shadow: 0 16px 28px rgba(0, 0, 0, 0.45); }
 
-/* Diapositiva con vídeo vertical: en pantalla ancha el vídeo va entero a la derecha, sobre su foto de fondo */
+/* Diapositiva con vídeo vertical. En pantalla ancha no se nota que es vertical: el vídeo va a la derecha
+   con los bordes fundidos, sobre un fondo con los colores de sus propios bordes (izquierdo y derecho,
+   medidos en el vídeo de la Cheesecake Ferrero). Si cambia el vídeo, cambian estos colores. */
 @media (orientation: landscape) {
-  .hero-media--vertical video { object-fit: contain; object-position: 85% center; }
+  .hero-media--vertical {
+    container-type: size;
+    background: linear-gradient(to bottom, rgb(163, 80, 45), rgb(164, 72, 42) 45%, rgb(158, 65, 41) 70%, rgb(140, 54, 36));
+  }
+  .hero-media--vertical::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgb(161, 52, 15), rgb(163, 58, 21) 35%, rgb(150, 51, 17) 60%, rgb(135, 46, 25));
+    -webkit-mask-image: linear-gradient(to right, transparent calc(95% - 56.25cqh * 0.8), #000 calc(95% - 56.25cqh * 0.2));
+    mask-image: linear-gradient(to right, transparent calc(95% - 56.25cqh * 0.8), #000 calc(95% - 56.25cqh * 0.2));
+  }
+  .hero-media--vertical img { display: none; }
+  .hero-media--vertical video {
+    left: auto;
+    right: 5%;
+    width: 56.25cqh;
+    object-fit: cover;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 24%, #000 80%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 24%, #000 80%, transparent);
+  }
 }
