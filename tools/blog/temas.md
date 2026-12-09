@@ -19,8 +19,8 @@ celebraciones. Nada que no tenga relación con lo que hacemos (sartenes, harinas
 | Cheesecake al horno: el truco para que quede cremosa | tarta de queso cremosa | La cheesecake de la carta | Publicado el 27/11/2026 con el «sí» de Iván · `2026-11-19-tarta-de-queso-cremosa` (escrito el 19/11/2026) |
 | Tequeños: qué son | qué son los tequeños | Están en la carta | Publicado el 27/11/2026 con el «sí» de Iván · `2026-11-19-tequenos` (escrito el 19/11/2026) |
 | Milanesa: qué es y en qué se diferencia del escalope | milanesa qué es | Las milanesas de la carta | 01/12/2026 · `2026-12-01-milanesa`, publicado el 03/12/2026 con el «sí» de Iván |
-| Hamburguesa vegetariana: cómo elegirla | hamburguesa vegetariana Lleida | La Veggie (solo «Vegetariana» y «Pídela con pan vegano y es vegana») | 08/12/2026 · `2026-12-08-hamburguesa-vegetariana`, esperando el «sí» de Iván |
-| Salsas para hamburguesa: las clásicas y cómo combinarlas | salsas para hamburguesa | Las salsas para mojar | 08/12/2026 · `2026-12-08-salsas-para-hamburguesa`, esperando el «sí» de Iván |
+| Hamburguesa vegetariana: cómo elegirla | hamburguesa vegetariana Lleida | La Veggie (solo «Vegetariana» y «Pídela con pan vegano y es vegana») | 08/12/2026 · `2026-12-08-hamburguesa-vegetariana`, publicado el 09/12/2026 con el «sí» de Iván |
+| Salsas para hamburguesa: las clásicas y cómo combinarlas | salsas para hamburguesa | Las salsas para mojar | 08/12/2026 · `2026-12-08-salsas-para-hamburguesa`, publicado el 09/12/2026 con el «sí» de Iván |
 | Plan en Lleida un viernes por la tarde: tardeo | tardeo Lleida | Los tardeos (`novedades.html`) | |
 | Paso del ecuador y comidas de fin de curso en Lleida | paso del ecuador Lleida | `grupos.html` | |
 | Fiestas de Lleida: Aplec del Caragol, Festes de Maig, Sant Miquel | Aplec del Caragol 2027 | Horario de esos días | |
