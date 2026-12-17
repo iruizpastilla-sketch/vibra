@@ -25,6 +25,6 @@ celebraciones. Nada que no tenga relación con lo que hacemos (sartenes, harinas
 | Paso del ecuador y comidas de fin de curso en Lleida | paso del ecuador Lleida | `grupos.html` | |
 | Fiestas de Lleida: Aplec del Caragol, Festes de Maig, Sant Miquel | Aplec del Caragol 2027 | Horario de esos días | |
 | Comida a domicilio en Lleida: cómo pedir para que llegue bien | hamburguesas a domicilio Lleida | Glovo y Uber, horario del delivery | |
-| Gyozas: qué son y de dónde vienen | qué son las gyozas | Las gyozas de la carta | 17/12/2026 · `2026-12-17-gyozas` |
-| Nachos: origen y qué llevan | nachos origen | Los nachos de la carta (solo sala) | 17/12/2026 · `2026-12-17-nachos` |
+| Gyozas: qué son y de dónde vienen | qué son las gyozas | Las gyozas de la carta | 17/12/2026 · `2026-12-17-gyozas`, publicado el 17/12/2026 con el «sí» de Iván |
+| Nachos: origen y qué llevan | nachos origen | Los nachos de la carta (solo sala) | 17/12/2026 · `2026-12-17-nachos`, publicado el 17/12/2026 con el «sí» de Iván |
 | Croquetas: de dónde vienen | origen de las croquetas | Las croquetas de la carta | |
