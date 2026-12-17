@@ -108,17 +108,45 @@
   <!-- BLOG -->
   <url>
     <loc>https://vibrastreetfood.com/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/ca/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/nachos-origen-y-que-llevan.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/nachos-origen-y-que-llevan.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/nachos-origen-i-que-porten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/nachos-origen-y-que-llevan.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/nachos-origen-i-que-porten.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/nachos-origen-y-que-llevan.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/nachos-origen-i-que-porten.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/nachos-origen-y-que-llevan.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/que-son-las-gyozas.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/que-son-las-gyozas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/que-son-les-gyozes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/que-son-las-gyozas.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/que-son-les-gyozes.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/que-son-las-gyozas.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/que-son-les-gyozes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/que-son-las-gyozas.html"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/blog/hamburguesa-vegetariana-de-que-se-hace.html</loc>
