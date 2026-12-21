@@ -111,9 +111,12 @@
     };
     // Días sueltos cerrados (diasCerrados de manifest.js, AAAA-MM-DD): cuentan como día sin tramo
     var cerrados = Array.isArray(marca.horarios.diasCerrados) ? marca.horarios.diasCerrados : [];
+    // Días sueltos con otro horario (diasEspeciales de manifest.js): ese día manda su tramo
+    var especiales = marca.horarios.diasEspeciales || {};
     var tramoDelDia = function (fecha) {
       var iso = fecha.getFullYear() + "-" + dos(fecha.getMonth() + 1) + "-" + dos(fecha.getDate());
-      return cerrados.indexOf(iso) !== -1 ? undefined : tramoDe(fecha.getDay());
+      if (cerrados.indexOf(iso) !== -1) return undefined;
+      return especiales[iso] || tramoDe(fecha.getDay());
     };
     var aMinutos = function (hhmm) {
       var p = hhmm.split(":");
