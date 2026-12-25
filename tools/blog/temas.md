@@ -13,7 +13,7 @@ celebraciones. Nada que no tenga relación con lo que hacemos (sartenes, harinas
 | Smash burger: qué es y cómo hacerla | smash burger qué es / receta | La carne va así a la plancha | 19/11/2026 · `2026-11-19-smash-burger` |
 | Qué hacer en Lleida en Navidad (luces, mercados, cabalgata) | qué hacer en Lleida en Navidad | Horario y cierres de Navidad | 01/12/2026 · `2026-12-01-navidad-en-lleida` (con el programa de la Paeria publicado el 26/11/2026), publicado el 03/12/2026 con el «sí» de Iván |
 | Ideas para celebrar un cumpleaños en Lleida | celebrar cumpleaños Lleida | `grupos.html` | |
-| Qué hacer en Lleida un domingo | qué hacer en Lleida domingo | Abre el domingo a las 12:00 | 22/12/2026 · `2026-12-22-domingo-en-lleida`, en pruebas, esperando el «sí» de Iván |
+| Qué hacer en Lleida un domingo | qué hacer en Lleida domingo | Abre el domingo a las 12:00 | 22/12/2026 · `2026-12-22-domingo-en-lleida`, publicado el 25/12/2026 con el «sí» de Iván |
 | Dónde cenar tarde en Lleida | cenar tarde Lleida | La cocina cierra a las 23:00 | |
 | Patatas bravas: de dónde vienen y cómo se hacen | patatas bravas origen / salsa brava | Bravas clásicas y Bravas Tremola | 19/11/2026 · `2026-11-19-patatas-bravas` |
 | Cheesecake al horno: el truco para que quede cremosa | tarta de queso cremosa | La cheesecake de la carta | Publicado el 27/11/2026 con el «sí» de Iván · `2026-11-19-tarta-de-queso-cremosa` (escrito el 19/11/2026) |
@@ -27,4 +27,4 @@ celebraciones. Nada que no tenga relación con lo que hacemos (sartenes, harinas
 | Comida a domicilio en Lleida: cómo pedir para que llegue bien | hamburguesas a domicilio Lleida | Glovo y Uber, horario del delivery | |
 | Gyozas: qué son y de dónde vienen | qué son las gyozas | Las gyozas de la carta | 17/12/2026 · `2026-12-17-gyozas`, publicado el 17/12/2026 con el «sí» de Iván |
 | Nachos: origen y qué llevan | nachos origen | Los nachos de la carta (solo sala) | 17/12/2026 · `2026-12-17-nachos`, publicado el 17/12/2026 con el «sí» de Iván |
-| Croquetas: de dónde vienen | origen de las croquetas | Las croquetas de la carta (el 16 de enero es su día) | 22/12/2026 · `2026-12-22-croquetas`, en pruebas, esperando el «sí» de Iván |
+| Croquetas: de dónde vienen | origen de las croquetas | Las croquetas de la carta (el 16 de enero es su día) | 22/12/2026 · `2026-12-22-croquetas`, publicado el 25/12/2026 con el «sí» de Iván |
