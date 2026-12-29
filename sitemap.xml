@@ -108,17 +108,45 @@
   <!-- BLOG -->
   <url>
     <loc>https://vibrastreetfood.com/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/ca/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/brownie-jugoso-origen-y-trucos.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/brownie-jugoso-origen-y-trucos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/brownie-sucos-origen-i-trucs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/brownie-jugoso-origen-y-trucos.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/brownie-sucos-origen-i-trucs.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/brownie-jugoso-origen-y-trucos.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/brownie-sucos-origen-i-trucs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/brownie-jugoso-origen-y-trucos.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/blog/hamburguesas-a-domicilio-como-pedir-y-recalentar.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/hamburguesas-a-domicilio-como-pedir-y-recalentar.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/hamburgueses-a-domicili-com-demanar-i-reescalfar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/hamburguesas-a-domicilio-como-pedir-y-recalentar.html"/>
+  </url>
+  <url>
+    <loc>https://vibrastreetfood.com/ca/blog/hamburgueses-a-domicili-com-demanar-i-reescalfar.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vibrastreetfood.com/blog/hamburguesas-a-domicilio-como-pedir-y-recalentar.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://vibrastreetfood.com/ca/blog/hamburgueses-a-domicili-com-demanar-i-reescalfar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vibrastreetfood.com/blog/hamburguesas-a-domicilio-como-pedir-y-recalentar.html"/>
   </url>
   <url>
     <loc>https://vibrastreetfood.com/blog/croquetas-origen-y-como-hacerlas.html</loc>
